@@ -12,7 +12,7 @@ const BirthDate = ({ date }) => {
     const formattedDate = birthDateObj.toLocaleDateString('he-IL');
 
     return (
-        <div style={{ padding: '15px', border: '1px dashed #ccc', borderRadius: '8px', marginTop: '10px' }}>
+        <div style={{ padding: '20px', border: '1px solid pink', borderRadius: '30px', marginTop: '2px' }}>
             <h3>פרטי יום הולדת</h3>
             <p>
                 מזל טוב! את בת {age}. 
